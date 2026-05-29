@@ -217,10 +217,10 @@ importers:
         version: 1.1.3
       '@openai/agents':
         specifier: 0.3.9
-        version: 0.3.9(ws@8.18.2)(zod@3.25.76)
+        version: 0.3.9(ws@8.21.0)(zod@3.25.76)
       '@openai/agents-extensions':
         specifier: 0.3.9
-        version: 0.3.9(@openai/agents@0.3.9(ws@8.18.2)(zod@3.25.76))(@openai/codex-sdk@0.86.0)(ws@8.18.2)(zod@3.25.76)
+        version: 0.3.9(@openai/agents@0.3.9(ws@8.21.0)(zod@3.25.76))(@openai/codex-sdk@0.86.0)(ws@8.21.0)(zod@3.25.76)
       hono:
         specifier: ^4.12.4
         version: 4.12.5
@@ -473,8 +473,8 @@ importers:
         specifier: ^5.8.1
         version: 5.8.1
       ws:
-        specifier: ^8.18.1
-        version: 8.18.2
+        specifier: ^8.20.1
+        version: 8.21.0
 
   examples/realtime-twilio-sip:
     dependencies:
@@ -498,7 +498,7 @@ importers:
         version: 5.0.0
       openai:
         specifier: ^6.26.0
-        version: 6.26.0(ws@8.18.2)(zod@4.3.5)
+        version: 6.26.0(ws@8.21.0)(zod@4.3.5)
 
   examples/research-bot:
     dependencies:
@@ -543,7 +543,7 @@ importers:
         version: 4.4.1
       openai:
         specifier: ^6.26.0
-        version: 6.26.0(ws@8.18.2)(zod@4.3.5)
+        version: 6.26.0(ws@8.21.0)(zod@4.3.5)
     devDependencies:
       '@types/debug':
         specifier: ^4.1.12
@@ -559,7 +559,7 @@ importers:
         version: 4.4.1
       openai:
         specifier: ^6.26.0
-        version: 6.26.0(ws@8.18.2)(zod@4.3.5)
+        version: 6.26.0(ws@8.21.0)(zod@4.3.5)
     devDependencies:
       '@types/debug':
         specifier: ^4.1.12
@@ -600,8 +600,8 @@ importers:
         specifier: ^6.0.42
         version: 6.0.42(zod@4.3.5)
       ws:
-        specifier: ^8.18.1
-        version: 8.18.2
+        specifier: ^8.20.1
+        version: 8.21.0
       zod:
         specifier: ^4.0.0
         version: 4.3.5
@@ -616,7 +616,7 @@ importers:
         version: 4.4.1
       openai:
         specifier: ^6.26.0
-        version: 6.26.0(ws@8.18.2)(zod@4.3.5)
+        version: 6.26.0(ws@8.21.0)(zod@4.3.5)
     devDependencies:
       '@ai-sdk/provider':
         specifier: ^1.1.3
@@ -640,8 +640,8 @@ importers:
         specifier: ^4.4.0
         version: 4.4.1
       ws:
-        specifier: ^8.18.1
-        version: 8.18.2
+        specifier: ^8.20.1
+        version: 8.21.0
     devDependencies:
       '@types/debug':
         specifier: ^4.1.12
@@ -2686,6 +2686,7 @@ packages:
 
   '@ungap/structured-clone@1.3.0':
     resolution: {integrity: sha512-WmoN8qaIAo7WTYWbAZuG8PYEhn5fkz7dZrqTBZ7dtt//lL2Gwms1IcnQ5yHqjDfX8Ft5j4YzDM23f87zBfDe9g==}
+    deprecated: Potential CWE-502 - Update to 1.3.1 or higher
 
   '@vercel/oidc@3.0.5':
     resolution: {integrity: sha512-fnYhv671l+eTTp48gB4zEsTW/YtRgRPnkI2nT7x6qw5rkI1Lq2hTmQIpHPgyThI0znLK+vX2n9XxKdXZ7BUbbw==}
@@ -6383,6 +6384,7 @@ packages:
 
   uuid@8.3.2:
     resolution: {integrity: sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg==}
+    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
     hasBin: true
 
   validator@13.15.26:
@@ -6592,8 +6594,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.18.2:
-    resolution: {integrity: sha512-DMricUmwGZUVr++AEAe2uiVM7UoO9MAVZMDu05UQOaUII0lp+zOzLLU4Xqh/JvTqklB1T4uELaaPBKyjE1r4fQ==}
+  ws@8.21.0:
+    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -7431,7 +7433,7 @@ snapshots:
     dependencies:
       duplexify: 4.1.3
       fastify-plugin: 5.0.1
-      ws: 8.18.2
+      ws: 8.21.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -7725,10 +7727,10 @@ snapshots:
       '@nodelib/fs.scandir': 2.1.5
       fastq: 1.20.1
 
-  '@openai/agents-core@0.3.9(ws@8.18.2)(zod@3.25.76)':
+  '@openai/agents-core@0.3.9(ws@8.21.0)(zod@3.25.76)':
     dependencies:
       debug: 4.4.3
-      openai: 6.26.0(ws@8.18.2)(zod@3.25.76)
+      openai: 6.26.0(ws@8.21.0)(zod@3.25.76)
     optionalDependencies:
       '@modelcontextprotocol/sdk': 1.26.0(zod@3.25.76)
       zod: 3.25.76
@@ -7737,14 +7739,14 @@ snapshots:
       - supports-color
       - ws
 
-  '@openai/agents-extensions@0.3.9(@openai/agents@0.3.9(ws@8.18.2)(zod@3.25.76))(@openai/codex-sdk@0.86.0)(ws@8.18.2)(zod@3.25.76)':
+  '@openai/agents-extensions@0.3.9(@openai/agents@0.3.9(ws@8.21.0)(zod@3.25.76))(@openai/codex-sdk@0.86.0)(ws@8.21.0)(zod@3.25.76)':
     dependencies:
       '@ai-sdk/provider': 2.0.0
-      '@openai/agents': 0.3.9(ws@8.18.2)(zod@3.25.76)
-      '@openai/agents-core': 0.3.9(ws@8.18.2)(zod@3.25.76)
+      '@openai/agents': 0.3.9(ws@8.21.0)(zod@3.25.76)
+      '@openai/agents-core': 0.3.9(ws@8.21.0)(zod@3.25.76)
       '@types/ws': 8.18.1
       debug: 4.4.3
-      ws: 8.18.2
+      ws: 8.21.0
       zod: 3.25.76
     optionalDependencies:
       '@openai/codex-sdk': 0.86.0
@@ -7752,11 +7754,11 @@ snapshots:
       - '@cfworker/json-schema'
       - supports-color
 
-  '@openai/agents-openai@0.3.9(ws@8.18.2)(zod@3.25.76)':
+  '@openai/agents-openai@0.3.9(ws@8.21.0)(zod@3.25.76)':
     dependencies:
-      '@openai/agents-core': 0.3.9(ws@8.18.2)(zod@3.25.76)
+      '@openai/agents-core': 0.3.9(ws@8.21.0)(zod@3.25.76)
       debug: 4.4.3
-      openai: 6.26.0(ws@8.18.2)(zod@3.25.76)
+      openai: 6.26.0(ws@8.21.0)(zod@3.25.76)
       zod: 3.25.76
     transitivePeerDependencies:
       - '@cfworker/json-schema'
@@ -7765,10 +7767,10 @@ snapshots:
 
   '@openai/agents-realtime@0.3.9(zod@3.25.76)':
     dependencies:
-      '@openai/agents-core': 0.3.9(ws@8.18.2)(zod@3.25.76)
+      '@openai/agents-core': 0.3.9(ws@8.21.0)(zod@3.25.76)
       '@types/ws': 8.18.1
       debug: 4.4.3
-      ws: 8.18.2
+      ws: 8.21.0
       zod: 3.25.76
     transitivePeerDependencies:
       - '@cfworker/json-schema'
@@ -7776,13 +7778,13 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@openai/agents@0.3.9(ws@8.18.2)(zod@3.25.76)':
+  '@openai/agents@0.3.9(ws@8.21.0)(zod@3.25.76)':
     dependencies:
-      '@openai/agents-core': 0.3.9(ws@8.18.2)(zod@3.25.76)
-      '@openai/agents-openai': 0.3.9(ws@8.18.2)(zod@3.25.76)
+      '@openai/agents-core': 0.3.9(ws@8.21.0)(zod@3.25.76)
+      '@openai/agents-openai': 0.3.9(ws@8.21.0)(zod@3.25.76)
       '@openai/agents-realtime': 0.3.9(zod@3.25.76)
       debug: 4.4.3
-      openai: 6.26.0(ws@8.18.2)(zod@3.25.76)
+      openai: 6.26.0(ws@8.21.0)(zod@3.25.76)
       zod: 3.25.76
     transitivePeerDependencies:
       - '@cfworker/json-schema'
@@ -11631,14 +11633,14 @@ snapshots:
       regex: 6.1.0
       regex-recursion: 6.0.2
 
-  openai@6.26.0(ws@8.18.2)(zod@3.25.76):
+  openai@6.26.0(ws@8.21.0)(zod@3.25.76):
     optionalDependencies:
-      ws: 8.18.2
+      ws: 8.21.0
       zod: 3.25.76
 
-  openai@6.26.0(ws@8.18.2)(zod@4.3.5):
+  openai@6.26.0(ws@8.21.0)(zod@4.3.5):
     optionalDependencies:
-      ws: 8.18.2
+      ws: 8.21.0
       zod: 4.3.5
 
   optionator@0.9.4:
@@ -13351,7 +13353,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.18.2: {}
+  ws@8.21.0: {}
 
   xtend@4.0.2: {}
 
